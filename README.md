@@ -1,46 +1,127 @@
-# Getting Started with Create React App
+# DonadaBarbershop 🪒✨
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Un sito vetrina moderno e responsive per il barbershop Donada, creato con React e TypeScript.
 
-## Available Scripts
+## 🚀 Caratteristiche
 
-In the project directory, you can run:
+- **Design Moderno**: Stile minimalista e POP con palette azzurro/bianco/nero
+- **Completamente Responsive**: Ottimizzato per mobile e desktop
+- **Componenti Riutilizzabili**: Architettura modulare e ben strutturata
+- **Animazioni Fluide**: Transizioni e hover effects eleganti
+- **Performance Ottimizzate**: Build ottimizzato per la produzione
 
-### `npm start`
+## 🛠️ Tecnologie Utilizzate
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- React 18
+- TypeScript
+- CSS3 con variabili CSS
+- Framer Motion per le animazioni
+- Lucide React per le icone
+- Font Inter per la tipografia
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 📱 Sezioni del Sito
 
-### `npm test`
+1. **Header**: Navigazione fissa con menu mobile
+2. **Hero**: Sezione principale con call-to-action
+3. **Servizi**: Taglio classico, barba e combo
+4. **Team**: Presentazione dei due barber
+5. **Contatti**: Informazioni e orari di apertura
+6. **Footer**: Link utili e copyright
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Come Avviare il Progetto
 
-### `npm run build`
+### Sviluppo Locale
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+# Installa le dipendenze
+npm install
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Avvia il server di sviluppo
+npm start
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# Il sito sarà disponibile su http://localhost:3000
+```
 
-### `npm run eject`
+### Build per la Produzione
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+```bash
+# Crea la build ottimizzata
+npm run build
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# La cartella build conterrà i file statici
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## 🌐 Deploy
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+### Netlify (Raccomandato)
 
-## Learn More
+1. Fai push del codice su GitHub
+2. Vai su [Netlify](https://netlify.com)
+3. Connetti il repository GitHub
+4. Imposta la build command: `npm run build`
+5. Imposta la publish directory: `build`
+6. Deploy automatico ad ogni push!
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### GitHub Pages
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+1. Installa gh-pages: `npm install --save-dev gh-pages`
+2. Aggiungi nel package.json:
+   ```json
+   "homepage": "https://tuousername.github.io/donadabarbershop",
+   "scripts": {
+     "predeploy": "npm run build",
+     "deploy": "gh-pages -d build"
+   }
+   ```
+3. Esegui: `npm run deploy`
+
+### Vercel
+
+1. Installa Vercel CLI: `npm i -g vercel`
+2. Esegui: `vercel` nella root del progetto
+3. Segui le istruzioni per il deploy
+
+## 🎨 Personalizzazione
+
+### Colori
+Modifica le variabili CSS in `src/App.css`:
+```css
+:root {
+  --primary: #00bfff;    /* Azzurro principale */
+  --secondary: #1e90ff;  /* Azzurro secondario */
+  --accent: #ff6b35;     /* Accento arancione */
+  --white: #ffffff;      /* Bianco */
+  --black: #000000;      /* Nero */
+}
+```
+
+### Contenuti
+- **Team**: Modifica i dati in `src/components/Team.tsx`
+- **Servizi**: Aggiorna in `src/components/Services.tsx`
+- **Contatti**: Cambia in `src/components/Contact.tsx`
+
+## 📱 Responsive Design
+
+Il sito è completamente responsive e ottimizzato per:
+- Mobile (320px+)
+- Tablet (768px+)
+- Desktop (1200px+)
+
+## 🔧 Script Disponibili
+
+- `npm start` - Avvia il server di sviluppo
+- `npm run build` - Crea la build di produzione
+- `npm test` - Esegue i test
+- `npm run eject` - Ejecta la configurazione (irreversibile)
+
+## 📄 Licenza
+
+Questo progetto è creato per DonadaBarbershop. Tutti i diritti riservati.
+
+## 🤝 Supporto
+
+Per domande o modifiche, contatta il team di sviluppo.
+
+---
+
+**DonadaBarbershop** - Stile professionale per uomini moderni ✂️💈
